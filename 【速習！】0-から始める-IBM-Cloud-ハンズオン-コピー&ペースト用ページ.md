@@ -5,7 +5,7 @@ https://cloud.ibm.com/
 
 * P.32  
 ツールチェーン名  
-`simple-website-20190702-受講者ID`
+`simple-website-20190917-受講者ID`
 
 
 * P.33  
@@ -22,4 +22,3 @@ server.js での変更後ソースコード
 1. [IBM Developer](https://developer.ibm.com/jp/)
 2. [Patterns アーカイブ - IBM Developer](https://developer.ibm.com/jp/patterns/)
 3. [IBM Garage Methodology](https://www.ibm.com/cloud/garage/)
-4. [Call for Code - IBM Developer](https://developer.ibm.com/jp/callforcode/)
