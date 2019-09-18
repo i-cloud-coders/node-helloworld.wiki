@@ -5,7 +5,7 @@ https://cloud.ibm.com/
 
 * P.32  
 ツールチェーン名  
-`simple-website-20190917-受講者ID`
+`simple-website-20190920-受講者ID`
 
 
 * P.33  
